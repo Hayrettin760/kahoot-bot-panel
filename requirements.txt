@@ -1,0 +1,3 @@
+fastapi
+uvicorn
+kahoot.py   # veya pip show kahoot ile tam ismi öğren, gerekirse vehbiu/kahoot-py gibi fork kur
